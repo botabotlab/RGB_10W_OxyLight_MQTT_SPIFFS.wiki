@@ -40,7 +40,7 @@ The WiFi settings can directly modified via serial (faster than using the access
 ```
 {
 "SSID" : "SSID",
-"Password" : "PASSWORD",
+"Pass" : "PASSWORD",
 "MQTT_Server" : "MQTT.Broker.IP",
 "MQTT_User" : "MQTT User",
 "MQTT_Pass" : "MQTT Pass",
