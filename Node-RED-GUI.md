@@ -8,11 +8,11 @@ Ex : **demo.addres.lab:1881** for the sequence editor and **demo.addres.lab:1881
 
 Login for the Sequence editor
 
-<img src="https://github.com/botabotlab/RGB_10W_OxyLight_MQTT_SPIFFS/blob/main/img/SeqLogin.PNG?raw=true" width="500" >
+<img src="https://github.com/botabotlab/RGB_10W_OxyLight_MQTT_SPIFFS/blob/main/img/SeqLogin.PNG?raw=true" width="400" >
 
 Login for the GUI
 
-<img src="https://github.com/botabotlab/RGB_10W_OxyLight_MQTT_SPIFFS/blob/main/img/GUILogin.PNG?raw=true" width="500" >
+<img src="https://github.com/botabotlab/RGB_10W_OxyLight_MQTT_SPIFFS/blob/main/img/GUILogin.PNG?raw=true" width="400" >
 
 # Sequence Editor
 
@@ -21,13 +21,13 @@ As the GUI is available on a Web GUI and hosted outside the ULG network, you can
 
 The sequence editor contains **TWO flows** _Oxygraph_ and _Oxygraph Demo_
 
-<img src="https://github.com/botabotlab/RGB_10W_OxyLight_MQTT_SPIFFS/blob/main/img/Flows.PNG?raw=true" width="1000" >
+<img src="https://github.com/botabotlab/RGB_10W_OxyLight_MQTT_SPIFFS/blob/main/img/Flows.PNG?raw=true" width="800" >
 
 ## Oxygraph Demo 
 
 The **Oxygraph Demo** flow provides all the documentation and demo flow to create, edit and test Light sequences.
 
-<img src="https://github.com/botabotlab/RGB_10W_OxyLight_MQTT_SPIFFS/blob/main/img/DemoSeq.PNG?raw=true" width="800" >
+<img src="https://github.com/botabotlab/RGB_10W_OxyLight_MQTT_SPIFFS/blob/main/img/DemoSeq.PNG?raw=true" width="500" >
 
 Nodes can be dragged and dropped on the flow from the left panel and more infos about nodes can be found on the "help/doc" menu or from the [Node-RED Documentation](https://nodered.org/docs/) 
 
@@ -42,7 +42,7 @@ You can connect a **Debug** node on any other Node output and examine it's paylo
 
 The Oxygraph flow contains all the sequences as well as a **Sequence template** that can be copied in order to create a new sequence. 
 
-<img src="https://github.com/botabotlab/RGB_10W_OxyLight_MQTT_SPIFFS/blob/main/img/TemplateSeq.PNG?raw=true" width="1000" >
+<img src="https://github.com/botabotlab/RGB_10W_OxyLight_MQTT_SPIFFS/blob/main/img/TemplateSeq.PNG?raw=true" width="800" >
 
 Two node should be edited :
 * Button node (light blue) : double clic on the node and change the **label**
@@ -67,4 +67,4 @@ The GUI can be accessed (from computer or smartphone) by adding **/ui** at the u
 
 The dashboard layout (button/slider position/size) can be modified from the Node-RED editor (by removing **/ui**).
 
-<img src="https://github.com/botabotlab/RGB_10W_OxyLight_MQTT_SPIFFS/blob/main/img/DashboardEdit.PNG?raw=true" width="800" >
+<img src="https://github.com/botabotlab/RGB_10W_OxyLight_MQTT_SPIFFS/blob/main/img/DashboardEdit.PNG?raw=true" width="300" >
